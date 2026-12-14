@@ -2,7 +2,7 @@
 
 Companion code, frozen derived comparison tables, checksum manifests, and technical documentation for:
 
-> **Quantifying information gains from reporting limits and sample origins in public pesticide-residue monitoring data**
+> **Reporting limits and sample origins govern directional certainty in pesticide residue comparisons**
 > Lei Peng, Xinxin Liu, Jun Chen, Fang Zhao, Xingtao Zhang, Dongjing Zhang, Weiwei Wang, Qingsheng Liu, Rong Li, and Jiuliang Xu*
 > Submitted to *Environmental Science: Processes & Impacts* (Royal Society of Chemistry).
 

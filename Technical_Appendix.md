@@ -1,6 +1,6 @@
 # Technical Appendix: Computational Pipeline, Solver Verification & Analysis Chronology
 
-This document records the complete engineering and computational verification details deliberately separated from the journal manuscript and Electronic Supplementary Information (ESI) of *"Quantifying information gains from reporting limits and sample origins in public pesticide-residue monitoring data"*.
+This document records the complete engineering and computational verification details deliberately separated from the journal manuscript and Electronic Supplementary Information (ESI) of *"Reporting limits and sample origins govern directional certainty in pesticide residue comparisons"*.
 
 ---
 
