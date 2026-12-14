@@ -1,0 +1,29 @@
+# Provenance
+
+This document records where the raw inputs to this reproducibility repository came from and how the packaged artifacts relate to them. For the full engineering detail (filtering rules, solver verification, analysis chronology), see `Technical_Appendix.md`.
+
+## Raw Source Archives (not redistributed)
+
+All raw monitoring datasets are public provider archives; they are cited in the manuscript References and are not redistributed here.
+
+| Source | Releases used | Accessed | Provider |
+| :--- | :--- | :--- | :--- |
+| USDA Pesticide Data Program (PDP) | 2021–2024 plant-food archives | 28 September 2026 | `https://www.ams.usda.gov/datasets/pdp/pdpdata` |
+| EFSA Annex VIII pesticide-occurrence releases | 2023 and 2024 Version 2 (vegetable subtree `MATRIX = P02`) | September–October 2026 | EFSA / Zenodo |
+| UK PRiF annual datasets | 2018 (revised), 2021, 2024 | September–October 2026 | UK Expert Committee on Pesticide Residues in Food |
+
+Provider checksums (MD5/SHA-256) and archived raw-file hashes were verified before aggregation.
+
+## Frozen Derived Artifacts (packaged here)
+
+* `data/` — frozen derived comparison-level tables produced by the analysis pipeline (denominators, interval endpoints, support/tie records, sensitivity and audit outputs). These are the only analysis inputs the figure-reconstruction scripts read.
+* `scripts/` — figure-reconstruction and audit scripts.
+* `SHA256_MANIFEST.csv` — SHA-256 checksums for every packaged input and script; validate with `python verify_sha256.py` (expected output: `SHA-256 PASS: 93 frozen inputs and source files`).
+* `Technical_Appendix.md` — computational pipeline, solver verification, and analysis chronology.
+* `redraw.py` — one-command regeneration of all 11 publication figures into `build/figures/` (requires `matplotlib`, `numpy`, `Pillow`, `PyYAML`; see `requirements.txt`).
+
+## Regeneration Notes
+
+* All derived tables under `data/` are byte-for-byte identical to the frozen analysis outputs; they are inputs, not products, of the packaged scripts.
+* `build/` is generated output and is intentionally not packaged or checksummed.
+* Packaging of this repository (manifest regeneration after Zenodo DOI insertion) was completed on 14 December 2026; content of the frozen derived tables is unchanged from the analysis freeze.

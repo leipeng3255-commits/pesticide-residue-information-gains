@@ -1,0 +1,64 @@
+food,form,origin,chemical,scenario,lower,upper,direction,baseline_direction,new_direction_from_linkage
+Aubergine(GB),Fresh,Imported (EC),cyantraniliprole,reported_points,-0.014583333333333334,0.0018055555555555555,0,0,False
+Aubergine(GB),Fresh,Imported (EC),cyantraniliprole,uniform_half_0.01,-0.01638888888888889,0.003611111111111111,0,0,False
+Aubergine(GB),Fresh,Imported (EC),cyantraniliprole,display_half_last_digit,-0.017638888888888888,0.004861111111111111,0,0,False
+Aubergine(GB),Fresh,Imported (EC),cyantraniliprole,relative_5pct,-0.015180555555555555,0.002402777777777778,0,0,False
+Aubergine(GB),Fresh,Imported (EC),cyantraniliprole,relative_10pct,-0.01577777777777778,0.003,0,0,False
+Aubergine(GB),Fresh,Imported (EC),cyantraniliprole,relative_20pct,-0.016972222222222222,0.004194444444444444,0,0,False
+Aubergine(GB),Fresh,Imported (EC),cyantraniliprole,relative_50pct,-0.020555555555555556,0.0077777777777777776,0,0,False
+Aubergine(GB),Fresh,Imported (EC),flonicamid (sum),reported_points,0.10222222222222223,0.11138888888888888,1,1,False
+Aubergine(GB),Fresh,Imported (EC),flonicamid (sum),uniform_half_0.01,0.09680555555555556,0.11680555555555555,1,1,False
+Aubergine(GB),Fresh,Imported (EC),flonicamid (sum),display_half_last_digit,0.07024305555555556,0.14336805555555557,1,1,False
+Aubergine(GB),Fresh,Imported (EC),flonicamid (sum),relative_5pct,0.09591666666666666,0.11769444444444445,1,1,False
+Aubergine(GB),Fresh,Imported (EC),flonicamid (sum),relative_10pct,0.08961111111111111,0.124,1,1,False
+Aubergine(GB),Fresh,Imported (EC),flonicamid (sum),relative_20pct,0.077,0.1366111111111111,1,1,False
+Aubergine(GB),Fresh,Imported (EC),flonicamid (sum),relative_50pct,0.03916666666666667,0.17444444444444446,1,1,False
+Aubergine(GB),Fresh,Imported (EC),sulfoxaflor,reported_points,-0.006666666666666667,0.011319444444444444,0,0,False
+Aubergine(GB),Fresh,Imported (EC),sulfoxaflor,uniform_half_0.01,-0.007673611111111111,0.012326388888888888,0,0,False
+Aubergine(GB),Fresh,Imported (EC),sulfoxaflor,display_half_last_digit,-0.007673611111111111,0.012326388888888888,0,0,False
+Aubergine(GB),Fresh,Imported (EC),sulfoxaflor,relative_5pct,-0.006881944444444445,0.011534722222222222,0,0,False
+Aubergine(GB),Fresh,Imported (EC),sulfoxaflor,relative_10pct,-0.007097222222222223,0.01175,0,0,False
+Aubergine(GB),Fresh,Imported (EC),sulfoxaflor,relative_20pct,-0.007527777777777778,0.012180555555555556,0,0,False
+Aubergine(GB),Fresh,Imported (EC),sulfoxaflor,relative_50pct,-0.008819444444444444,0.013472222222222222,0,0,False
+Broccoli(GB),Fresh,Imported (EC),clopyralid,reported_points,-0.00787037037037037,0.011342592592592593,0,0,False
+Broccoli(GB),Fresh,Imported (EC),clopyralid,uniform_half_0.01,-0.008263888888888888,0.01173611111111111,0,0,False
+Broccoli(GB),Fresh,Imported (EC),clopyralid,display_half_last_digit,-0.00920138888888889,0.012673611111111111,0,0,False
+Broccoli(GB),Fresh,Imported (EC),clopyralid,relative_5pct,-0.008032407407407408,0.01150462962962963,0,0,False
+Broccoli(GB),Fresh,Imported (EC),clopyralid,relative_10pct,-0.008194444444444445,0.011666666666666667,0,0,False
+Broccoli(GB),Fresh,Imported (EC),clopyralid,relative_20pct,-0.008518518518518519,0.011990740740740741,0,0,False
+Broccoli(GB),Fresh,Imported (EC),clopyralid,relative_50pct,-0.00949074074074074,0.012962962962962963,0,0,False
+Broccoli(GB),Fresh,Imported (EC),propamocarb (sum),reported_points,-0.01752314814814815,0.0011574074074074073,0,0,False
+Broccoli(GB),Fresh,Imported (EC),propamocarb (sum),uniform_half_0.01,-0.01818287037037037,0.0018171296296296297,0,0,False
+Broccoli(GB),Fresh,Imported (EC),propamocarb (sum),display_half_last_digit,-0.019849537037037037,0.0034837962962962965,0,0,False
+Broccoli(GB),Fresh,Imported (EC),propamocarb (sum),relative_5pct,-0.018017361111111112,0.0016516203703703704,0,0,False
+Broccoli(GB),Fresh,Imported (EC),propamocarb (sum),relative_10pct,-0.018511574074074073,0.0021458333333333334,0,0,False
+Broccoli(GB),Fresh,Imported (EC),propamocarb (sum),relative_20pct,-0.0195,0.0031342592592592594,0,0,False
+Broccoli(GB),Fresh,Imported (EC),propamocarb (sum),relative_50pct,-0.02246527777777778,0.006099537037037037,0,0,False
+Broccoli(GB),Fresh,Imported (EC),spirotetramat (partial sum),reported_points,0.0024074074074074076,0.017893518518518517,1,1,True
+Broccoli(GB),Fresh,Imported (EC),spirotetramat (partial sum),uniform_half_0.01,0.00015046296296296297,0.020150462962962964,1,1,True
+Broccoli(GB),Fresh,Imported (EC),spirotetramat (partial sum),display_half_last_digit,-0.002662037037037037,0.022962962962962963,0,1,True
+Broccoli(GB),Fresh,Imported (EC),spirotetramat (partial sum),relative_5pct,0.0010833333333333333,0.01921759259259259,1,1,True
+Broccoli(GB),Fresh,Imported (EC),spirotetramat (partial sum),relative_10pct,-0.00024074074074074075,0.020541666666666666,0,1,True
+Broccoli(GB),Fresh,Imported (EC),spirotetramat (partial sum),relative_20pct,-0.0028888888888888888,0.023189814814814816,0,1,True
+Broccoli(GB),Fresh,Imported (EC),spirotetramat (partial sum),relative_50pct,-0.010833333333333334,0.03113425925925926,0,1,True
+Peppers(sweet)(GB),Fresh,Imported (EC),cyantraniliprole,reported_points,-0.011028985507246377,0.005652173913043478,0,0,False
+Peppers(sweet)(GB),Fresh,Imported (EC),cyantraniliprole,uniform_half_0.01,-0.012688405797101449,0.007311594202898551,0,0,False
+Peppers(sweet)(GB),Fresh,Imported (EC),cyantraniliprole,display_half_last_digit,-0.012688405797101449,0.007311594202898551,0,0,False
+Peppers(sweet)(GB),Fresh,Imported (EC),cyantraniliprole,relative_5pct,-0.011296376811594204,0.0059195652173913045,0,0,False
+Peppers(sweet)(GB),Fresh,Imported (EC),cyantraniliprole,relative_10pct,-0.011563768115942029,0.006186956521739131,0,0,False
+Peppers(sweet)(GB),Fresh,Imported (EC),cyantraniliprole,relative_20pct,-0.012098550724637681,0.006721739130434783,0,0,False
+Peppers(sweet)(GB),Fresh,Imported (EC),cyantraniliprole,relative_50pct,-0.013702898550724638,0.008326086956521738,0,0,False
+Peppers(sweet)(GB),Fresh,Imported (EC),flonicamid (sum),reported_points,0.07286956521739131,0.08453623188405797,1,1,False
+Peppers(sweet)(GB),Fresh,Imported (EC),flonicamid (sum),uniform_half_0.01,0.06870289855072463,0.08870289855072463,1,1,False
+Peppers(sweet)(GB),Fresh,Imported (EC),flonicamid (sum),display_half_last_digit,0.05905072463768116,0.09835507246376812,1,1,False
+Peppers(sweet)(GB),Fresh,Imported (EC),flonicamid (sum),relative_5pct,0.0676463768115942,0.08975942028985508,1,1,False
+Peppers(sweet)(GB),Fresh,Imported (EC),flonicamid (sum),relative_10pct,0.0624231884057971,0.09498260869565217,1,1,False
+Peppers(sweet)(GB),Fresh,Imported (EC),flonicamid (sum),relative_20pct,0.0519768115942029,0.10542898550724637,1,1,False
+Peppers(sweet)(GB),Fresh,Imported (EC),flonicamid (sum),relative_50pct,0.02063768115942029,0.13676811594202898,1,1,False
+Peppers(sweet)(GB),Fresh,Imported (EC),fosetyl-al (sum),reported_points,-0.17804347826086955,0.19615942028985509,0,0,False
+Peppers(sweet)(GB),Fresh,Imported (EC),fosetyl-al (sum),uniform_half_0.01,-0.17868840579710146,0.19680434782608697,0,0,False
+Peppers(sweet)(GB),Fresh,Imported (EC),fosetyl-al (sum),display_half_last_digit,-0.1910144927536232,0.2091304347826087,0,0,False
+Peppers(sweet)(GB),Fresh,Imported (EC),fosetyl-al (sum),relative_5pct,-0.18073550724637683,0.19885144927536233,0,0,False
+Peppers(sweet)(GB),Fresh,Imported (EC),fosetyl-al (sum),relative_10pct,-0.18342753623188407,0.20154347826086957,0,0,False
+Peppers(sweet)(GB),Fresh,Imported (EC),fosetyl-al (sum),relative_20pct,-0.18881159420289856,0.20692753623188406,0,0,False
+Peppers(sweet)(GB),Fresh,Imported (EC),fosetyl-al (sum),relative_50pct,-0.20496376811594202,0.22307971014492753,0,0,False

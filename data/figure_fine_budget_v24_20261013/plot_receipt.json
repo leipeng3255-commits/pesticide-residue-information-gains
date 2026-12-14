@@ -1,0 +1,12 @@
+{
+  "source": "fine_budget_v24_20261013_ties/tableS16b_all_integer_budgets.csv",
+  "source_sha256": "0ab5ee9e75feaf2cb93d6d48d1b5e996841e587a4d3ec2fb5157a6bb9b4af27c",
+  "code_sha256": "ffa95d2dd2ce0d1d7d87a75af95f06057a4596b6208478dda878d13e22a2535c",
+  "panels": {
+    "A": "PDP2023 hash",
+    "B": "PDP2024 hash",
+    "C": "EFSA2024V2 hash"
+  },
+  "clipped_text": [],
+  "scope": "Every integer budget; exact descriptive allocation expectations, not confidence intervals."
+}

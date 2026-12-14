@@ -1,0 +1,8 @@
+food,form,origin,chemical,scenario,lower,upper,direction,baseline_direction,new_direction_from_linkage
+Broccoli(GB),Fresh,Imported (EC),spirotetramat (partial sum),reported_points,0.0024074074074074076,0.017893518518518517,1,1,True
+Broccoli(GB),Fresh,Imported (EC),spirotetramat (partial sum),uniform_half_0.01,0.00015046296296296297,0.020150462962962964,1,1,True
+Broccoli(GB),Fresh,Imported (EC),spirotetramat (partial sum),display_half_last_digit,-0.002662037037037037,0.022962962962962963,0,1,True
+Broccoli(GB),Fresh,Imported (EC),spirotetramat (partial sum),relative_5pct,0.0010833333333333333,0.01921759259259259,1,1,True
+Broccoli(GB),Fresh,Imported (EC),spirotetramat (partial sum),relative_10pct,-0.00024074074074074075,0.020541666666666666,0,1,True
+Broccoli(GB),Fresh,Imported (EC),spirotetramat (partial sum),relative_20pct,-0.0028888888888888888,0.023189814814814816,0,1,True
+Broccoli(GB),Fresh,Imported (EC),spirotetramat (partial sum),relative_50pct,-0.010833333333333334,0.03113425925925926,0,1,True

@@ -1,0 +1,4 @@
+food,chemical,relative_error_tipping_fraction,interpretation
+Aubergine(GB),flonicamid (sum),0.8105726872246696,Strict sign is lost at equality; symmetric bounded error on quantified values only; ND limits fixed
+Broccoli(GB),spirotetramat (partial sum),0.09090909090909091,Strict sign is lost at equality; symmetric bounded error on quantified values only; ND limits fixed
+Peppers(sweet)(GB),flonicamid (sum),0.697558268590455,Strict sign is lost at equality; symmetric bounded error on quantified values only; ND limits fixed

@@ -1,0 +1,17 @@
+comparison_id,unit,chemical
+1,UK2021_GB_aubergine,chlorate
+2,UK2021_GB_aubergine,flonicamid (sum)
+3,UK2021_GB_aubergine,fluopyram
+4,UK2021_GB_aubergine,pirimicarb
+5,UK2021_GB_broccoli,chlorate
+6,UK2021_GB_broccoli,propamocarb (sum)
+7,UK2021_GB_broccoli,spirotetramat (partial sum)
+8,UK2024_GB_aubergine_development,cyantraniliprole
+9,UK2024_GB_aubergine_development,flonicamid (sum)
+10,UK2024_GB_aubergine_development,sulfoxaflor
+11,UK2024_GB_broccoli_development,clopyralid
+12,UK2024_GB_broccoli_development,propamocarb (sum)
+13,UK2024_GB_broccoli_development,spirotetramat (partial sum)
+14,UK2024_GB_pepper_development,cyantraniliprole
+15,UK2024_GB_pepper_development,flonicamid (sum)
+16,UK2024_GB_pepper_development,fosetyl-al (sum)

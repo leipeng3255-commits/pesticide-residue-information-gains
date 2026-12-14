@@ -1,0 +1,4 @@
+release,relative_error,eligible,finite,both_all_nd,other_finite,baseline_finite_signed,retained_finite_signed,lost_finite_signed,finite_positive,finite_negative,open_reference,baseline_open_signed,retained_open_signed,lost_open_signed,new_signs,finite_resolution_pct,finite_baseline_retention_pct,other_finite_resolution_pct
+PDP2023,0,4428,4133,3719,414,55,55,0,24,31,295,7,7,0,0,1.3307524800387127,100.0,13.285024154589372
+PDP2024,0,4475,4212,3764,448,53,53,0,24,29,263,12,12,0,0,1.258309591642925,100.0,11.830357142857142
+EFSA2024V2,0,36382,36011,33886,2125,490,490,0,187,303,371,0,0,0,0,1.3606953430896116,100.0,23.058823529411764

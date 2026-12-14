@@ -1,0 +1,10 @@
+{
+  "input_sha256": {
+    "grilling_sensitivity_20260930/denominators.csv": "edcffea0870c16aa537ebf6a693a5c7cc228c516c88d7b3d1420202d29add5e9",
+    "grilling_sensitivity_20260930/budget_summary.csv": "25635df605b602983271ab67ddd51abd9005e5e37b1a11b7fc713dabd3345778",
+    "grilling_sensitivity_20260930/support_mechanisms.csv": "eb8a76cede924764ed20bd093b1347cc68c8c4db3bf9d08858b190d9f81f011c",
+    "repairability_extension_20260928/figure2_recovery_long.csv": "23ca6ea85b95d0980b66b05dec9b3eb29ffa5192e7ad3666084f7476a0a4cb66",
+    "visible_recoverability_20260930/budget_summary.csv": "1ac42ecfab076bb1deb4f2a6135cd90d4bf541ab76fa0b407a4d6e2313a20bc9",
+    "visible_recoverability_20260930/denominators.csv": "be097c1b312fae61fcd9f29bc3e0647357df4c062978c7e3e920bd8abab0c921"
+  }
+}

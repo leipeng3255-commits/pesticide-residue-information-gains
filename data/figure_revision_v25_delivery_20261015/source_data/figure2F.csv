@@ -1,0 +1,7 @@
+release,scenario,budget_fraction,previous_separation,possible_separation,possible_support_separation,possible_random_mean,possible_random_min,possible_random_max,possible_support_random_mean,possible_support_random_min,possible_support_random_max,previous_minus_random,feasible_minus_random
+EFSA2024V2,hash,0,0,0,0,0,0,0,0,0,0,0.0,0.0
+EFSA2024V2,hash,0.1,124,250,250,250,250,250,250,250,250,-126.0,0.0
+EFSA2024V2,hash,0.25,127,250,250,250,250,250,250,250,250,-123.0,0.0
+EFSA2024V2,hash,0.5,133,250,250,250,250,250,250,250,250,-117.0,0.0
+EFSA2024V2,hash,0.75,182,250,250,250,250,250,250,250,250,-68.0,0.0
+EFSA2024V2,hash,1,250,250,250,250,250,250,250,250,250,0.0,0.0

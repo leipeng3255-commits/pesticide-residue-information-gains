@@ -1,0 +1,10 @@
+release,scenario,maskable,baseline,visible_possible,recoverable
+PDP2023,hash,4133,32,217,23
+PDP2023,origin1_first,4133,24,195,31
+PDP2023,origin2_first,4133,31,219,24
+PDP2024,hash,4212,23,231,30
+PDP2024,origin1_first,4212,24,210,29
+PDP2024,origin2_first,4212,30,237,23
+EFSA2024V2,hash,36010,239,1068,250
+EFSA2024V2,origin1_first,36010,188,1278,301
+EFSA2024V2,origin2_first,36010,300,847,189

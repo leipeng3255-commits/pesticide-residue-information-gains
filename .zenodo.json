@@ -1,0 +1,21 @@
+{
+  "title": "Quantifying information gains from reporting limits and sample origins in public pesticide-residue monitoring data — Reproducibility Code and Frozen Derived Tables",
+  "upload_type": "software",
+  "publication_date": "2026-12-14",
+  "description": "Reproducible figure-reconstruction scripts, SHA-256 verification manifests, frozen derived summary tables, and technical documentation accompanying the manuscript submitted to Environmental Science: Processes & Impacts.",
+  "creators": [
+    {"name": "Peng, Lei", "affiliation": "China Agricultural University; Suzhou University"},
+    {"name": "Liu, Xinxin", "affiliation": "Suzhou University"},
+    {"name": "Chen, Jun", "affiliation": "China Agricultural University; Suzhou University"},
+    {"name": "Zhao, Fang", "affiliation": "Suzhou University"},
+    {"name": "Zhang, Xingtao", "affiliation": "Suzhou University"},
+    {"name": "Zhang, Dongjing", "affiliation": "Suzhou University"},
+    {"name": "Wang, Weiwei", "affiliation": "Suzhou University"},
+    {"name": "Liu, Qingsheng", "affiliation": "China Agricultural University"},
+    {"name": "Li, Rong", "affiliation": "China Agricultural University"},
+    {"name": "Xu, Jiuliang", "affiliation": "China Agricultural University"}
+  ],
+  "keywords": ["pesticide residues", "left-censored data", "deterministic concentration intervals", "analytical metadata", "reproducibility"],
+  "access_right": "open",
+  "license": "MIT"
+}

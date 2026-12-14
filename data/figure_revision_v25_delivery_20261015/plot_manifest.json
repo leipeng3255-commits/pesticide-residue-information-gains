@@ -1,0 +1,476 @@
+{
+  "inputs_sha256": {
+    "grilling_sensitivity_20260930/denominators.csv": "edcffea0870c16aa537ebf6a693a5c7cc228c516c88d7b3d1420202d29add5e9",
+    "grilling_sensitivity_20260930/support_mechanisms.csv": "eb8a76cede924764ed20bd093b1347cc68c8c4db3bf9d08858b190d9f81f011c",
+    "visible_recoverability_20260930/denominators.csv": "be097c1b312fae61fcd9f29bc3e0647357df4c062978c7e3e920bd8abab0c921",
+    "visible_recoverability_20260930/budget_summary.csv": "1ac42ecfab076bb1deb4f2a6135cd90d4bf541ab76fa0b407a4d6e2313a20bc9",
+    "quantified_value_stress_20261009/fixed_scenario_summary.csv": "6d633e16fe049afa64d90ad6c50ef02226451d4bd7bc228ac839895846236749",
+    "real_release_extension_20261008_v2/uk_comparisons.csv": "6175322d8dd0e9049438f862a3683025b580909addb7bd80c164f55bf3c8b529",
+    "release_validation_20261008/uk_sensitivity.csv": "db294fff9dec9e0eb2ac3e5e8b97ddf2eef3153113b4ef98a0d8e4707efd6985",
+    "release_validation_20261008/uk_relative_tipping_points.csv": "364e35d55a6d587f26142f855e6c3683070db030e8f26c888c3f435781646ff1",
+    "scientific_revision_v23_20261013/tableS15d_uk_paired_relative_stress.csv": "eb04b369d643b629f78e03ca9e7eede5a9d056b684f53c6fb8071047e6bb1e4f",
+    "scientific_revision_v23_20261013/tableS15e_uk_paired_stress_summary.csv": "b874a218a3ba2f7cb14576dd979c623354475d0e5e3fccc7f6cb8f2c1f5ee439",
+    "efsa_common_support_20261013/pairwise_support.csv": "79a985d8b9604f2ff8edcac170de2d69a68ae5e21849fc29c0e359bec7ebf8f9",
+    "efsa_common_support_20261013/matched_keys.csv": "abdfbdca4006d1038edd79e04cbf6036d50b1e257126b92899edfda8d23d2774",
+    "release_validation_20261008/efsa_strategy_programme_results.csv": "b6f946a9191e9653b8d165ca503f474b25b034d143c3668d36f08c2bc0f08b6d",
+    "FAC_Part_A_\u6295\u7a3f\u8d44\u6599_v21_\u5171\u540c\u652f\u6301\u8865\u5f3a_\u8d21\u732e\u5f85\u586b\u5199/03_supplement/tableS14d_opposite_sample_traces.csv": "6e737bc0ee2ba324d1360e2cbe703b6b00524bbc9c3acea21319dc338b716369",
+    "scientific_revision_v23_20261013/tableS15a_efsa_common_support_stress.csv": "5ce832e292d2cfb72d1b1a37e4ee5eb7c1a388e2f57757f1f00c6f329d00e3aa"
+  },
+  "panels": [
+    {
+      "figure": 1,
+      "panel": "A",
+      "file": "source_data/figure1A.csv",
+      "sources": [
+        "grilling_sensitivity_20260930/denominators.csv"
+      ],
+      "transformation": "Select min_n=10; plot eligible, finite and maskable counts",
+      "denominator": "Each source-specific comparison universe",
+      "sha256": "f7394331fdd2c22602b106efa55336d1644325d82c1bf0a17bf9078f075a4847"
+    },
+    {
+      "figure": 1,
+      "panel": "B",
+      "file": "source_data/figure1B.csv",
+      "sources": [
+        "grilling_sensitivity_20260930/denominators.csv"
+      ],
+      "transformation": "Disjoint partition finite = both-all-ND + other indeterminate + strict",
+      "denominator": "Finite comparisons per source",
+      "sha256": "4030898dc6b7e28bf229c45d8e51669d8c45e500c4abc45e13c467f78834bc9a"
+    },
+    {
+      "figure": 1,
+      "panel": "C",
+      "file": "source_data/figure1C.csv",
+      "sources": [
+        "grilling_sensitivity_20260930/denominators.csv"
+      ],
+      "transformation": "100 * finite_determinate / finite",
+      "denominator": "4133, 4212, 36011 finite pairs",
+      "sha256": "4030898dc6b7e28bf229c45d8e51669d8c45e500c4abc45e13c467f78834bc9a"
+    },
+    {
+      "figure": 1,
+      "panel": "D",
+      "file": "source_data/figure1D.csv",
+      "sources": [
+        "grilling_sensitivity_20260930/denominators.csv"
+      ],
+      "transformation": "100 * finite_determinate / (finite - both_all_nd); diagnostic only",
+      "denominator": "414, 448, 2125 non-all-ND pairs; does not replace full denominator",
+      "sha256": "4030898dc6b7e28bf229c45d8e51669d8c45e500c4abc45e13c467f78834bc9a"
+    },
+    {
+      "figure": 1,
+      "panel": "E",
+      "file": "source_data/figure1E.csv",
+      "sources": [
+        "quantified_value_stress_20261009/fixed_scenario_summary.csv"
+      ],
+      "transformation": "Select r=0; display counts left/right of zero by sign, not negative frequencies",
+      "denominator": "Finite-reference comparisons, separately by source",
+      "sha256": "520f7c266e8bb0d96bc23932035765c43f784d28f26994099d3d33131f013ae0"
+    },
+    {
+      "figure": 1,
+      "panel": "F",
+      "file": "source_data/figure1F.csv",
+      "sources": [
+        "quantified_value_stress_20261009/fixed_scenario_summary.csv"
+      ],
+      "transformation": "Select r=0; do not merge finite and genuinely open strict signs",
+      "denominator": "Finite: 4133/4212/36011; open: 295/263/371",
+      "sha256": "520f7c266e8bb0d96bc23932035765c43f784d28f26994099d3d33131f013ae0"
+    },
+    {
+      "figure": 1,
+      "panel": "G",
+      "file": "source_data/figure1G.csv",
+      "sources": [
+        "grilling_sensitivity_20260930/denominators.csv"
+      ],
+      "transformation": "For each fixed n=5,10,20 calculate 100*finite_determinate/finite",
+      "denominator": "Separate release/threshold finite counts in CSV; same samples, no independent replications",
+      "sha256": "edcffea0870c16aa537ebf6a693a5c7cc228c516c88d7b3d1420202d29add5e9"
+    },
+    {
+      "figure": 1,
+      "panel": "H",
+      "file": "source_data/figure1H.csv",
+      "sources": [
+        "grilling_sensitivity_20260930/denominators.csv"
+      ],
+      "transformation": "Stack determinate after masking plus additional recoverable signs",
+      "denominator": "Maskable pairs: 4133,4212,36010; EFSA has one non-maskable finite strict pair",
+      "sha256": "f7394331fdd2c22602b106efa55336d1644325d82c1bf0a17bf9078f075a4847"
+    },
+    {
+      "figure": 2,
+      "panel": "A",
+      "file": "source_data/figure2A.csv",
+      "sources": [
+        "visible_recoverability_20260930/budget_summary.csv"
+      ],
+      "transformation": "Hash intervention; compare previous, feasible-first score and random means at identical budgets",
+      "denominator": "All maskable pairs retained in budget; no fine-budget inference",
+      "sha256": "edf059a7869c2d685b740315fe5dad33dcc6e277b7f9f5ac95698e954970c933"
+    },
+    {
+      "figure": 2,
+      "panel": "D",
+      "file": "source_data/figure2D.csv",
+      "sources": [
+        "visible_recoverability_20260930/budget_summary.csv"
+      ],
+      "transformation": "Algebraic policy gain minus feasible-first random mean",
+      "denominator": "Same maskable-pair budget and visible information; not a significance test",
+      "sha256": "664c1e82d37b59365f7279f9e7827bb35e578482e1956e7a8956fe217ec436fd"
+    },
+    {
+      "figure": 2,
+      "panel": "B",
+      "file": "source_data/figure2B.csv",
+      "sources": [
+        "visible_recoverability_20260930/budget_summary.csv"
+      ],
+      "transformation": "Hash intervention; compare previous, feasible-first score and random means at identical budgets",
+      "denominator": "All maskable pairs retained in budget; no fine-budget inference",
+      "sha256": "dbe2da57fc1223c2d2149eeca5c441d200861c145ae8560129e80fecec8d984c"
+    },
+    {
+      "figure": 2,
+      "panel": "E",
+      "file": "source_data/figure2E.csv",
+      "sources": [
+        "visible_recoverability_20260930/budget_summary.csv"
+      ],
+      "transformation": "Algebraic policy gain minus feasible-first random mean",
+      "denominator": "Same maskable-pair budget and visible information; not a significance test",
+      "sha256": "760aab3fae8ad24fbddb308c1f7c629fd31ffca24da34f392beca414d15fb8e6"
+    },
+    {
+      "figure": 2,
+      "panel": "C",
+      "file": "source_data/figure2C.csv",
+      "sources": [
+        "visible_recoverability_20260930/budget_summary.csv"
+      ],
+      "transformation": "Hash intervention; compare previous, feasible-first score and random means at identical budgets",
+      "denominator": "All maskable pairs retained in budget; no fine-budget inference",
+      "sha256": "2a1b08817104fc0a6a861c66ca2d06a6a0dde41a29ac0c2974ea1b14ab14d458"
+    },
+    {
+      "figure": 2,
+      "panel": "F",
+      "file": "source_data/figure2F.csv",
+      "sources": [
+        "visible_recoverability_20260930/budget_summary.csv"
+      ],
+      "transformation": "Algebraic policy gain minus feasible-first random mean",
+      "denominator": "Same maskable-pair budget and visible information; not a significance test",
+      "sha256": "a22be819c6733fe34151df528823e1bc96121d2c50b50b0bd99cb0831b30e6af"
+    },
+    {
+      "figure": 2,
+      "panel": "G",
+      "file": "source_data/figure2G.csv",
+      "sources": [
+        "visible_recoverability_20260930/denominators.csv"
+      ],
+      "transformation": "100 * visible_possible / maskable, all nine intervention/source cells",
+      "denominator": "Maskable counts; screening uses no hidden upper limits",
+      "sha256": "8ac1990e251a63d61516e4950879d3682189ead368b4df3dcb05fc7afbe7bc7b"
+    },
+    {
+      "figure": 2,
+      "panel": "H",
+      "file": "source_data/figure2H.csv",
+      "sources": [
+        "visible_recoverability_20260930/denominators.csv"
+      ],
+      "transformation": "Recoverable direction counts by source and masked-side intervention",
+      "denominator": "Same samples; three interventions not independent studies",
+      "sha256": "be097c1b312fae61fcd9f29bc3e0647357df4c062978c7e3e920bd8abab0c921"
+    },
+    {
+      "figure": 3,
+      "panel": "A",
+      "file": "source_data/figure3A.csv",
+      "sources": [
+        "grilling_sensitivity_20260930/support_mechanisms.csv",
+        "grilling_sensitivity_20260930/denominators.csv"
+      ],
+      "transformation": "100*category pairs/maskable; three mutually exclusive historical-support classes",
+      "denominator": "Maskable counts per source at n=10",
+      "sha256": "9c43271db48c4b7fa99ccfb939453c7544760978936c8c845175329911ae6bb8"
+    },
+    {
+      "figure": 3,
+      "panel": "B",
+      "file": "source_data/figure3B.csv",
+      "sources": [
+        "grilling_sensitivity_20260930/support_mechanisms.csv"
+      ],
+      "transformation": "Category recoverable counts; no conditioning on observed success for eligibility",
+      "denominator": "All maskable pairs; bars sum to conditional ceiling",
+      "sha256": "9c43271db48c4b7fa99ccfb939453c7544760978936c8c845175329911ae6bb8"
+    },
+    {
+      "figure": 3,
+      "panel": "C",
+      "file": "source_data/figure3C.csv",
+      "sources": [
+        "grilling_sensitivity_20260930/support_mechanisms.csv"
+      ],
+      "transformation": "100*recoverable/pairs within each support class; empty class is NA, not 0",
+      "denominator": "Each category-specific pair count, not all finite comparisons",
+      "sha256": "b29c54a8dfd0483eb63866e3a4eff8bbfecd6dfcefea7770c34375cab3ffaa35"
+    },
+    {
+      "figure": 3,
+      "panel": "D",
+      "file": "source_data/figure3D.csv",
+      "sources": [
+        "grilling_sensitivity_20260930/support_mechanisms.csv"
+      ],
+      "transformation": "Partition EFSA no-exact-cell pairs into specified coarser match and none",
+      "denominator": "15229 unmatched EFSA pairs; descriptors not relaxed for analysis",
+      "sha256": "dd8e4c28e0599b37333f0213e427d48eb745f9e340bff10b3859d2eeb6d12160"
+    },
+    {
+      "figure": 3,
+      "panel": "E",
+      "file": "source_data/figure3E.csv",
+      "sources": [
+        "grilling_sensitivity_20260930/support_mechanisms.csv"
+      ],
+      "transformation": "Partition no-exact-cell recoverable directions into coarser match and none",
+      "denominator": "116 recoverable unmatched EFSA pairs; one additional exact-no-ND recovery separate",
+      "sha256": "6a4ebe669f0f996a957c7b21e583a4d379e8a752cced7d4c94bb528eb6cd58f5"
+    },
+    {
+      "figure": 3,
+      "panel": "F",
+      "file": "source_data/figure3F.csv",
+      "sources": [
+        "grilling_sensitivity_20260930/denominators.csv",
+        "grilling_sensitivity_20260930/support_mechanisms.csv"
+      ],
+      "transformation": "Plot recovery_pct at prespecified n=5,10,20; primary n=10",
+      "denominator": "Maskable pairs at each threshold; same samples, no repeated-study inference",
+      "sha256": "b9431626db10325e899ac8af71bcb54da2bf9112bb7c2119b292768b7470e4df"
+    },
+    {
+      "figure": 3,
+      "panel": "G",
+      "file": "source_data/figure3G.csv",
+      "sources": [
+        "grilling_sensitivity_20260930/denominators.csv",
+        "grilling_sensitivity_20260930/support_mechanisms.csv"
+      ],
+      "transformation": "Plot all_nd_pct at prespecified n=5,10,20; primary n=10",
+      "denominator": "Finite pairs at each threshold; same samples, no repeated-study inference",
+      "sha256": "b9431626db10325e899ac8af71bcb54da2bf9112bb7c2119b292768b7470e4df"
+    },
+    {
+      "figure": 3,
+      "panel": "H",
+      "file": "source_data/figure3H.csv",
+      "sources": [
+        "grilling_sensitivity_20260930/denominators.csv",
+        "grilling_sensitivity_20260930/support_mechanisms.csv"
+      ],
+      "transformation": "Plot exact_nd_pct at prespecified n=5,10,20; primary n=10",
+      "denominator": "Maskable pairs at each threshold; same samples, no repeated-study inference",
+      "sha256": "b9431626db10325e899ac8af71bcb54da2bf9112bb7c2119b292768b7470e4df"
+    },
+    {
+      "figure": 4,
+      "panel": "A",
+      "file": "source_data/figure4A.csv",
+      "sources": [
+        "real_release_extension_20261008_v2/uk_comparisons.csv"
+      ],
+      "transformation": "Count exhaustive mutually exclusive candidate admission statuses",
+      "denominator": "156 candidate form/analyte/import-stratum comparisons, not independent studies",
+      "sha256": "b2648f01b223e4abf219a7dedce20022645587258d2723c58d44ed2150532f1d"
+    },
+    {
+      "figure": 4,
+      "panel": "B",
+      "file": "source_data/figure4B.csv",
+      "sources": [
+        "real_release_extension_20261008_v2/uk_comparisons.csv"
+      ],
+      "transformation": "Plot n_uk and n_import separately for each admitted native definition",
+      "denominator": "Nine admitted fresh UK\u2013EC comparison keys; K1\u2013K9 caption mapping",
+      "sha256": "f89a06617a21314541dbb9bb92c3d08474126a0fa428bb0ad92e6bd1b091d12a"
+    },
+    {
+      "figure": 4,
+      "panel": "C",
+      "file": "source_data/figure4C.csv",
+      "sources": [
+        "real_release_extension_20261008_v2/uk_comparisons.csv"
+      ],
+      "transformation": "Width=upper-lower for Table a comparator and linked sample detail",
+      "denominator": "Nine admitted comparisons; comparator already uses attained bin minima/maxima",
+      "sha256": "beea417b52bee2d3caa1a81406a674f7b51d7e8a268e76812371192f29fc6354"
+    },
+    {
+      "figure": 4,
+      "panel": "E",
+      "file": "source_data/figure4E.csv",
+      "sources": [
+        "real_release_extension_20261008_v2/uk_comparisons.csv"
+      ],
+      "transformation": "Plot full domestic-minus-EC bounds before/after linkage; no interval is a CI",
+      "denominator": "Nine admitted reported-point comparison keys",
+      "sha256": "f89a06617a21314541dbb9bb92c3d08474126a0fa428bb0ad92e6bd1b091d12a"
+    },
+    {
+      "figure": 4,
+      "panel": "F",
+      "file": "source_data/figure4F.csv",
+      "sources": [
+        "real_release_extension_20261008_v2/uk_comparisons.csv"
+      ],
+      "transformation": "3\u00d73 counts of strict signs before/after linkage; zero is indeterminate",
+      "denominator": "Nine admitted comparison keys; not nine independent trials",
+      "sha256": "3a0260b5aaa50ab7e9f308d0ca1784dd7892945b512916035aa92ff99947912b"
+    },
+    {
+      "figure": 4,
+      "panel": "G",
+      "file": "source_data/figure4G.csv",
+      "sources": [
+        "release_validation_20261008/uk_sensitivity.csv"
+      ],
+      "transformation": "Display all seven fixed perturbation envelopes for new spirotetramat partial-sum direction",
+      "denominator": "One fresh broccoli UK\u2013EC sample comparison; ND limits held fixed",
+      "sha256": "31fcf18ab95046f16a53f0b14f43bb9f3467e9a7b56668f572aa577779ab50ed"
+    },
+    {
+      "figure": 4,
+      "panel": "D",
+      "file": "source_data/figure4D.csv",
+      "sources": [
+        "scientific_revision_v23_20261013/tableS15d_uk_paired_relative_stress.csv"
+      ],
+      "transformation": "100*(1-linked width/summary width), both representations under identical relative widening; blue line is median of all nine",
+      "denominator": "Same nine admitted pairs at every scenario, including three unchanged widths",
+      "sha256": "eb04b369d643b629f78e03ca9e7eede5a9d056b684f53c6fb8071047e6bb1e4f"
+    },
+    {
+      "figure": 4,
+      "panel": "H",
+      "file": "source_data/figure4H.csv",
+      "sources": [
+        "scientific_revision_v23_20261013/tableS15e_uk_paired_stress_summary.csv"
+      ],
+      "transformation": "Count strict directions after equally perturbing summary and linked representations",
+      "denominator": "Nine admitted pairs at every scenario",
+      "sha256": "b874a218a3ba2f7cb14576dd979c623354475d0e5e3fccc7f6cb8f2c1f5ee439"
+    },
+    {
+      "figure": 5,
+      "panel": "A",
+      "file": "source_data/figure5A.csv",
+      "sources": [
+        "efsa_common_support_20261013/pairwise_support.csv"
+      ],
+      "transformation": "Symmetric matrix of shared finite keys; diagonal not a contrast; all six sets retained",
+      "denominator": "Shared finite keys per exact six-field contrast, no pooled total",
+      "sha256": "79a985d8b9604f2ff8edcac170de2d69a68ae5e21849fc29c0e359bec7ebf8f9"
+    },
+    {
+      "figure": 5,
+      "panel": "B",
+      "file": "source_data/figure5B.csv",
+      "sources": [
+        "efsa_common_support_20261013/pairwise_support.csv"
+      ],
+      "transformation": "100*shared/original_eligible for each stratum; empty supports excluded from rate plots and remain in A",
+      "denominator": "Each original eligible stratum count; overlapping contrasts not independent",
+      "sha256": "4561c2163759d6cd4dcb79fcd842d405cc99c54438a99c97a44b2a5645f30878"
+    },
+    {
+      "figure": 5,
+      "panel": "C",
+      "file": "source_data/figure5C.csv",
+      "sources": [
+        "efsa_common_support_20261013/pairwise_support.csv"
+      ],
+      "transformation": "100*both-all-ND/shared finite for each stratum; empty supports excluded from rate plots and remain in A",
+      "denominator": "755,943,984 shared finite keys; overlapping contrasts not independent",
+      "sha256": "4561c2163759d6cd4dcb79fcd842d405cc99c54438a99c97a44b2a5645f30878"
+    },
+    {
+      "figure": 5,
+      "panel": "D",
+      "file": "source_data/figure5D.csv",
+      "sources": [
+        "efsa_common_support_20261013/pairwise_support.csv"
+      ],
+      "transformation": "100*strict/(shared finite - both-all-ND) for each stratum; empty supports excluded from rate plots and remain in A",
+      "denominator": "Each stratum-specific non-all-ND count, not original universe; overlapping contrasts not independent",
+      "sha256": "4561c2163759d6cd4dcb79fcd842d405cc99c54438a99c97a44b2a5645f30878"
+    },
+    {
+      "figure": 5,
+      "panel": "E",
+      "file": "source_data/figure5E.csv",
+      "sources": [
+        "efsa_common_support_20261013/pairwise_support.csv",
+        "efsa_common_support_20261013/matched_keys.csv"
+      ],
+      "transformation": "Among keys with \u22651 strict sign, disjoint counts of one signed, both same, both opposite; neither retained in CSV",
+      "denominator": "39,42,13 keys with \u22651 sign, selected from 755,943,984 shared finite keys; no pooled support",
+      "sha256": "70beb6d8fac66211327a8868db2be0a41971c483c9666355616940dcd87520ed"
+    },
+    {
+      "figure": 5,
+      "panel": "F",
+      "file": "source_data/figure5F.csv",
+      "sources": [
+        "efsa_common_support_20261013/pairwise_support.csv",
+        "release_validation_20261008/efsa_strategy_programme_results.csv"
+      ],
+      "transformation": "Compare original and matched strict/finite percentages without statistical adjustment",
+      "denominator": "Original finite denominator vs each selected shared finite denominator; not strategy effects",
+      "sha256": "3ab8d5a3b962e1a72beef016712f668b40518b94b769006693b47c0afd9d7ae9"
+    },
+    {
+      "figure": 5,
+      "panel": "G",
+      "file": "source_data/figure5G.csv",
+      "sources": [
+        "FAC_Part_A_\u6295\u7a3f\u8d44\u6599_v21_\u5171\u540c\u652f\u6301\u8865\u5f3a_\u8d21\u732e\u5f85\u586b\u5199/03_supplement/tableS14d_opposite_sample_traces.csv"
+      ],
+      "transformation": "All five outcome-selected opposite direction trace endpoints; zero reference line",
+      "denominator": "Five contrast entries, not independent samples/studies; no robustness test added",
+      "sha256": "aaeee90e2aca1b9c596e08964796c110d1d553be409d35a08fc69490c49f02aa"
+    },
+    {
+      "figure": 5,
+      "panel": "H",
+      "file": "source_data/figure5H.csv",
+      "sources": [
+        "scientific_revision_v23_20261013/tableS15a_efsa_common_support_stress.csv"
+      ],
+      "transformation": "Count shared keys whose two strict directions are opposite under the same quantified-value widening; three empty supports retained in CSV",
+      "denominator": "755,943,984 shared finite keys; overlapping supports, not independent studies",
+      "sha256": "5ce832e292d2cfb72d1b1a37e4ee5eb7c1a388e2f57757f1f00c6f329d00e3aa"
+    }
+  ],
+  "manuscript_width_inches": 6.4,
+  "main_figures": 5,
+  "main_panels": 40,
+  "analysis_scope": "Re-expression of saved CSVs only; no fitted model or new population estimate",
+  "software": {
+    "python": "3.14.4 (main, Apr  7 2026, 13:13:20) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "matplotlib": "3.11.1",
+    "numpy": "2.4.4"
+  }
+}

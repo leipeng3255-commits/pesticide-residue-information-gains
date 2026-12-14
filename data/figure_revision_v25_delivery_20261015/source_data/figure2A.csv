@@ -1,0 +1,7 @@
+release,scenario,budget_fraction,previous_separation,possible_separation,possible_support_separation,possible_random_mean,possible_random_min,possible_random_max,possible_support_random_mean,possible_support_random_min,possible_support_random_max
+PDP2023,hash,0,0,0,0,0,0,0,0,0,0
+PDP2023,hash,0.1,13,23,23,23,23,23,23,23,23
+PDP2023,hash,0.25,13,23,23,23,23,23,23,23,23
+PDP2023,hash,0.5,13,23,23,23,23,23,23,23,23
+PDP2023,hash,0.75,15,23,23,23,23,23,23,23,23
+PDP2023,hash,1,23,23,23,23,23,23,23,23,23

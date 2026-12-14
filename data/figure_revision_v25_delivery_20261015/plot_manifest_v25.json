@@ -1,0 +1,9 @@
+{
+  "code_sha256": "4b5d7b0344caf5b1eca2aaf199770127a5902a8462b43cffd4d42b8112fbd0da",
+  "input_sha256": {
+    "tableS17a_candidates.csv": "faa9ddb9e184e25779feb2ae89abad9f9b21f5094e9e1e03c49e2ecaa4cd56e6",
+    "tableS17b_intervals.csv": "4f05e4bd9853deeb14f050be14ddf399e6dfda706b79aeb4df15cb064a114e8d"
+  },
+  "baseline_change": "Figure 4 relabelled Table a only; Figure 6 audits stronger summary baseline",
+  "expected_panels": 16
+}

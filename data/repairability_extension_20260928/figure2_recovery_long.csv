@@ -1,0 +1,73 @@
+release,budget,policy,gain,random_min,random_max
+PDP 2023,0,predicted_separation,0,0,0
+PDP 2023,0,missing_count,0,0,0
+PDP 2023,0,historical_width,0,0,0
+PDP 2023,0,random_gain_mean,0,0,0
+PDP 2023,0.1,predicted_separation,13,0,6
+PDP 2023,0.1,missing_count,1,0,6
+PDP 2023,0.1,historical_width,1,0,6
+PDP 2023,0.1,random_gain_mean,2.22,0,6
+PDP 2023,0.25,predicted_separation,13,1,11
+PDP 2023,0.25,missing_count,7,1,11
+PDP 2023,0.25,historical_width,5,1,11
+PDP 2023,0.25,random_gain_mean,5.52,1,11
+PDP 2023,0.5,predicted_separation,13,5,16
+PDP 2023,0.5,missing_count,15,5,16
+PDP 2023,0.5,historical_width,10,5,16
+PDP 2023,0.5,random_gain_mean,10.96,5,16
+PDP 2023,0.75,predicted_separation,15,12,22
+PDP 2023,0.75,missing_count,17,12,22
+PDP 2023,0.75,historical_width,15,12,22
+PDP 2023,0.75,random_gain_mean,17.12,12,22
+PDP 2023,1,predicted_separation,23,23,23
+PDP 2023,1,missing_count,23,23,23
+PDP 2023,1,historical_width,23,23,23
+PDP 2023,1,random_gain_mean,23,23,23
+PDP 2024,0,predicted_separation,0,0,0
+PDP 2024,0,missing_count,0,0,0
+PDP 2024,0,historical_width,0,0,0
+PDP 2024,0,random_gain_mean,0,0,0
+PDP 2024,0.1,predicted_separation,9,0,7
+PDP 2024,0.1,missing_count,1,0,7
+PDP 2024,0.1,historical_width,2,0,7
+PDP 2024,0.1,random_gain_mean,2.94,0,7
+PDP 2024,0.25,predicted_separation,9,3,13
+PDP 2024,0.25,missing_count,2,3,13
+PDP 2024,0.25,historical_width,3,3,13
+PDP 2024,0.25,random_gain_mean,7.55,3,13
+PDP 2024,0.5,predicted_separation,9,9,21
+PDP 2024,0.5,missing_count,15,9,21
+PDP 2024,0.5,historical_width,9,9,21
+PDP 2024,0.5,random_gain_mean,14.86,9,21
+PDP 2024,0.75,predicted_separation,16,14,27
+PDP 2024,0.75,missing_count,17,14,27
+PDP 2024,0.75,historical_width,16,14,27
+PDP 2024,0.75,random_gain_mean,21.92,14,27
+PDP 2024,1,predicted_separation,30,30,30
+PDP 2024,1,missing_count,30,30,30
+PDP 2024,1,historical_width,30,30,30
+PDP 2024,1,random_gain_mean,30,30,30
+EFSA 2024 V2,0,predicted_separation,0,0,0
+EFSA 2024 V2,0,missing_count,0,0,0
+EFSA 2024 V2,0,historical_width,0,0,0
+EFSA 2024 V2,0,random_gain_mean,0,0,0
+EFSA 2024 V2,0.1,predicted_separation,124,14,34
+EFSA 2024 V2,0.1,missing_count,13,14,34
+EFSA 2024 V2,0.1,historical_width,8,14,34
+EFSA 2024 V2,0.1,random_gain_mean,25.38,14,34
+EFSA 2024 V2,0.25,predicted_separation,127,46,82
+EFSA 2024 V2,0.25,missing_count,56,46,82
+EFSA 2024 V2,0.25,historical_width,23,46,82
+EFSA 2024 V2,0.25,random_gain_mean,64,46,82
+EFSA 2024 V2,0.5,predicted_separation,133,104,145
+EFSA 2024 V2,0.5,missing_count,119,104,145
+EFSA 2024 V2,0.5,historical_width,86,104,145
+EFSA 2024 V2,0.5,random_gain_mean,125.98,104,145
+EFSA 2024 V2,0.75,predicted_separation,182,170,204
+EFSA 2024 V2,0.75,missing_count,184,170,204
+EFSA 2024 V2,0.75,historical_width,182,170,204
+EFSA 2024 V2,0.75,random_gain_mean,187.76,170,204
+EFSA 2024 V2,1,predicted_separation,250,250,250
+EFSA 2024 V2,1,missing_count,250,250,250
+EFSA 2024 V2,1,historical_width,250,250,250
+EFSA 2024 V2,1,random_gain_mean,250,250,250
