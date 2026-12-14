@@ -41,4 +41,4 @@ To maintain strictly sequential citation order in *Environmental Science: Proces
 
 ## Citation & Archiving
 
-Upon Zenodo deposit, cite the archived release via its permanent DOI (`10.5281/zenodo.25188094`) alongside the *Environmental Science: Processes & Impacts* article.
+Upon Zenodo deposit, cite the archived release via its permanent DOI (`10.5281/zenodo.25188093`) alongside the *Environmental Science: Processes & Impacts* article.
