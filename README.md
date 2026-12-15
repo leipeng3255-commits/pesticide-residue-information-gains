@@ -1,4 +1,4 @@
-# US and European surveys rarely show whether domestic or imported produce has higher pesticide residues
+# Reporting limits and sample origins govern domestic–imported pesticide comparisons in food monitoring
 
 Lei Peng, Xinxin Liu, Jun Chen, Fang Zhao, Xingtao Zhang, Dongjing Zhang, Weiwei Wang, Qingsheng Liu, Rong Li and Jiuliang Xu
 
