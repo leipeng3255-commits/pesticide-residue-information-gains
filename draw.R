@@ -50,7 +50,7 @@ num <- function(x) as.numeric(x)
 pretty_n <- function(x) formatC(x, format = "d", big.mark = ",")
 gap <- function(x) sprintf("%+.2f", x)
 signed <- function(x) sub("^-", "\u2212", gap(x))
-unit <- "\u00b5g/kg"
+unit <- "\u00b5g kg\u207b\u00b9"
 colour <- function(d) ifelse(d > 0, sea, ifelse(d < 0, rust, steel))
 interval <- function(lo, hi) sprintf("[%.2f, %.2f]", lo, hi)
 range_name <- function(lo, hi) ifelse(lo > 0, "Domestic", ifelse(hi < 0, "Imports", "Unclear"))
@@ -74,7 +74,7 @@ export <- function(p, n, h) {
   print(p)
   dev.off()
   agg_tiff(paste0(path, ".tiff"), width = width, height = h, units = "mm",
-           res = 640, compression = "lzw", background = "white")
+           res = 600, compression = "lzw", background = "white")
   print(p)
   dev.off()
   message("Fig. ", n, ": ", width, " x ", h, " mm")
@@ -137,10 +137,14 @@ names_us <- c(B22 = "Cyprodinil", AKG = "Fluopyram", B80 = "Acetamiprid", B75 = 
               "597" = "Cypermethrin", B41 = "Fenhexamid", B10 = "Hexythiazox",
               "967" = "Imidacloprid", "607" = "Metalaxyl/mefenoxam",
               "170" = "Methamidophos", "624" = "Tetrahydrophthalimide")
-bk <- lapply(2023:2024, function(yr) {
-  data <- read_input(paste0("PDP", yr, "_baseline_signed_tipping"))
-  subset(data, commodity == "BK" & form == "FR")
-})
+us <- lapply(2023:2024, function(yr) read_input(paste0("PDP", yr, "_baseline_signed_tipping")))
+# Count shared clear residues in every food/form, including one-sided results.
+keys <- c("commodity", "form", "analyte")
+stopifnot(all(vapply(us, function(z) !anyDuplicated(z[keys]) && all(abs(num(z$direction)) == 1), logical(1))))
+shared <- merge(us[[1]][keys], us[[2]][keys], by = keys)
+counts <- with(shared, table(paste(commodity, form)))
+stopifnot(counts["BK FR"] == 14, max(counts[names(counts) != "BK FR"]) < counts["BK FR"])
+bk <- lapply(us, function(z) subset(z, commodity == "BK" & form == "FR"))
 codes <- names(names_us)
 stopifnot(setequal(intersect(bk[[1]]$analyte, bk[[2]]$analyte), codes),
           all(sapply(bk, function(a) !anyDuplicated(a$analyte))))
@@ -364,8 +368,8 @@ survey_plot <- function() {
   w <- 87
   edge <- x + w*neither/complete
   p <- canvas(100) + subhead(96,"a","All comparisons with complete records") +
-    txt(x,88.8,"Neither group had a detection",8.3,muted,0,TRUE) +
-    txt(156,88.8,"At least one detection",8.3,navy,1,TRUE) +
+    txt(x,88.8,"Neither group had a quantified result",8.3,muted,0,TRUE) +
+    txt(156,88.8,"At least one quantified result",8.3,navy,1,TRUE) +
     rule(1,156,85.3) + txt(1,y,survey,8.6,ink,0,TRUE) +
     bar(x,edge,y,paper,6.4) + bar(edge,x+w,y,navy,6.4) +
     txt(x+2,y,of(neither,complete),8.25,muted,0) +
@@ -374,7 +378,7 @@ survey_plot <- function() {
   y <- c(28,17.3,6.6)
   left <- x+w*num(s$finite_negative)/detected
   right <- x+w*(1-num(s$finite_positive)/detected)
-  p <- p + subhead(48,"b","Complete comparisons with at least one detection") +
+  p <- p + subhead(48,"b","Complete comparisons with at least one quantified result") +
     txt(x,40.3,"Imports higher",8.1,rust,0,TRUE) +
     txt(x+w/2,40.3,"Higher average unclear",8.1,muted,.5,TRUE) +
     txt(x+w,40.3,"Domestic higher",8.1,sea,1,TRUE) +
@@ -424,18 +428,19 @@ information <- function() {
   for (j in 1:2) {
     shift <- 80*(j-1)
     g <- cases[(j-1)*4+1:4,]
-    to_x <- function(v) shift+44.5+v*1.39
+    to_x <- function(v) shift+45.5+v*1.36
     yy <- c(41.4,34.9,24,17.5)
     t <- c(-5,0,10,20)
     cols <- ifelse(g$lo>0,sea,steel)
-    p <- p + txt(shift+1,48,paste0(g$n_uk[1]," UK-grown, ",g$n_ec[1]," imported"),7.8,muted,0) +
-      txt(shift+54.5,48,"Lower bound and range",7.8,muted) +
-      seg(to_x(t),to_x(t),13.7,44.4,ifelse(t==0,ink,grid),.25) +
+    p <- p + txt(shift+1,50.8,paste0(g$n_uk[1]," UK-grown, ",g$n_ec[1]," imported"),7.8,muted,0) +
+      txt(shift+1,46.3,"Allowed change",7.85,muted,0) +
+      txt(shift+49.8,46.3,"Lower bound and range",7.85,muted) +
+      seg(to_x(t),to_x(t),13.7,44,ifelse(t==0,ink,grid),.25) +
       txt(to_x(t),10.4,tick(t),7.3,muted) +
       txt(shift+1,c(38.2,20.8),c("0%","5%"),8,ink,0,TRUE) +
       txt(shift+8,yy,rep(c("Detailed","Origins"),2),7.8,muted,0) +
       range_bar(to_x(g$lo),to_x(g$hi),yy,cols,1.72) +
-      txt(shift+33.5,yy,signed(g$lo),7.65,ifelse(g$lo>0,sea,muted),1,TRUE)
+      txt(shift+32.5,yy,signed(g$lo),7.65,ifelse(g$lo>0,sea,muted),1,TRUE)
   }
   p <- p + txt(78.5,3.1,paste0("UK-grown minus imported average (",unit,")"),8.4,ink)
   export(p,2,h)
@@ -445,10 +450,13 @@ transfer <- function() {
   h <- 194
   ids <- c(1,2,3,5,4,11,12,7,13,14,6,8,10,9)
   stopifnot(identical(sort(ids),as.numeric(1:14)))
+  incomplete_2024 <- bk[[2]]$reference_type == "open"
+  stopifnot(identical(codes[incomplete_2024], "597"))
+  labels <- paste0(names_us, ifelse(incomplete_2024, "*", ""))
   y <- 167.3-(0:13)*4.9 - rep(c(0,1.3,2.6),c(2,3,9))
   p <- canvas(h) + subhead(190,"a","Fresh blackberries sampled in the US in two consecutive years") +
     txt(1,181.7,"Minimum gap",8.1,muted,0,TRUE) + txt(1,176.8,paste0("between averages (",unit,")"),7.6,muted,0) +
-    txt(1,y,unname(names_us)[ids],8.15,ink,0) +
+    txt(1,y,labels[ids],8.15,ink,0) +
     rule(1,156,c(173,mean(y[2:3]),mean(y[5:6]))) +
     txt(137.9,181.7,"Clear in both years",8.15,ink,bold=TRUE)
   for (j in 1:2) {
@@ -522,7 +530,7 @@ supplement <- function() {
     subhead(180,"a","Clear differences at three minimum sample counts") +
     head(172.5) +
     txt(1,172.5,"Samples per group",7.85,muted,0) +
-    txt(1,c(164.8,137.6),c("All complete comparisons","Complete comparisons with a detection"),8.55,ink,0,TRUE) +
+    txt(1,c(164.8,137.6),c("All complete comparisons","Complete comparisons with a quantified result"),8.55,ink,0,TRUE) +
     txt(156,c(164.8,137.6),c("Bar scale: 0 to 2%","Bar scale: 0 to 30%"),7.7,muted,1) +
     rule(1,156,111.5,steel) +
     subhead(105,"b","Clear differences lost after withholding reporting limits") + head(97.5) +
@@ -544,8 +552,10 @@ supplement <- function() {
       den <- if(j==1) all_n[ids] else some_n[ids]
       val <- 100*decided[ids]/den
       y <- c(158.8,131.6)[j]-(0:2)*6.45
-      p <- p + bar(x,x+13.6,y,pale,2.85) + bar(x,x+13.6*val/c(2,30)[j],y,rowcols,2.85) +
-        txt(x+24,y,sprintf("%.2f%%",val),7.65,ink,1) +
+      # Leave extra room for European denominators without changing the bar scale.
+      pct_x <- x + if (i == 3) 22.3 else 24
+      p <- p + bar(x,x+12,y,pale,2.85) + bar(x,x+12*val/c(2,30)[j],y,rowcols,2.85) +
+        txt(pct_x,y,sprintf("%.2f%%",val),7.65,ink,1) +
         txt(x+38.5,y,paste0(decided[ids],"/",pretty_n(den)),7.45,muted,1)
     }
     p <- p + bar(x,x+13.6,yy,pale,3.2) + bar(x,x+13.6*affected[ids]/pool[ids],yy,c(navy,steel,steel),3.2) +

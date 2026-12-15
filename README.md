@@ -15,11 +15,11 @@ python3 verify_sha256.py
 Rscript --vanilla draw.R
 ```
 
-The first command verifies the release files using the Python standard library. The second writes three main figures and one supplementary figure (SVG, PDF, PNG and 640 dpi TIFF), 20 CSV files and session information to `build/paper/`. The R code can also run by itself. See [rendering notes](R_figures.txt) for definitions and [sources](sources.csv) for the exact input paths and hashes. Helvetica Neue was used for the article; font substitutions can change label spacing.
+The first command verifies the release files using the Python standard library. The second writes three main figures and one supplementary figure (SVG, PDF, PNG and 600 dpi RGB LZW TIFF), 20 CSV files and session information to `build/paper/`. The R code can also run by itself. See [rendering notes](R_figures.txt) for definitions and [sources](sources.csv) for the exact input paths and hashes. Helvetica Neue was used for the article; font substitutions can change label spacing.
 
 | Article | Survey and evidence | Derived files under `data/` |
 |---|---|---|
-| Fig. 1, Table 1 | Detections, differences in average residues and completeness of the records | `figure1E.csv` |
+| Fig. 1, Table 1 | Quantified results, differences in average residues and completeness of the records | `figure1E.csv` |
 | Fig. 2a | Withholding one group's reporting limits | `figure1H.csv`, `figure2H.csv` |
 | Fig. 2b-d, Tables 2 and S1 | Four UK aubergine comparisons and twelve other vegetable comparisons | `tableS17a_candidates.csv`, `tableS17b_intervals.csv` |
 | Fig. 3a | Fourteen residues in fresh blackberries in both US surveys | `PDP2023_baseline_signed_tipping.csv`, `PDP2024_baseline_signed_tipping.csv` |

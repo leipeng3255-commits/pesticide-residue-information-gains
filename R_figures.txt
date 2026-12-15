@@ -10,7 +10,7 @@ Tested with R 4.6.1, ggplot2 4.0.3, ragg, svglite and systemfonts. No network
 connection is needed when the libraries are installed. On macOS the PDF device
 is Quartz; elsewhere R needs Cairo PDF support. The print font is Helvetica
 Neue. Substituting Arial, Liberation Sans or DejaVu Sans may change spacing.
-Output: vector PDF and SVG, 300 dpi PNG, 640 dpi RGB LZW TIFF, source-value
+Output: vector PDF and SVG, 300 dpi PNG, 600 dpi RGB LZW TIFF, source-value
 CSVs for figures and tables and sessionInfo.txt. The build/paper/ directory is
 regenerated when the script runs. Width in the manuscript: 157 mm.
 
@@ -36,16 +36,18 @@ tests or multiple-comparison adjustments are used in these figures.
 
 Figure 1 and Table 1: figure1E. Complete records have a value or upper
 limit for every result (finite). In panel b the denominator is other_finite,
-the subset with at least one detection. Table 1 also counts comparisons
+the subset with at least one quantified result (the historical `detected`
+column of Fig1_survey.csv). Table 1 also counts comparisons
 where limits were missing (open_reference); its last column adds clear
 results from both subsets.
 
 Figure 2a: figure1H and figure2H. For one fixed, reproducible random choice
-of origin group per comparison, remove the limits for non-detections in
+of origin group per comparison, remove the limits for unquantified results in
 that group. The denominator is the initially clear, eligible subset
 (initial_determinate + recoverable), not all tested comparisons. Figure S1b
-gives two alternative priorities. Do not pool rows or infer actual rates
-of missing data. One European comparison had no non-detections.
+gives two alternative priorities. If the priority group has no limit to
+withhold, use the other group. Do not pool rows or infer actual rates of
+missing data. One European comparison had only quantified results.
 
 Figure 2b-d, Table 2 and Table S1: tableS17a_candidates and tableS17b_intervals.
 The 16 comparisons meeting the criteria are the same across the three levels
@@ -61,7 +63,10 @@ fresh blackberries (BK, FR), an exploratory example. Bar lengths are the
 absolute minimum gaps. Fig3_blackberries.csv retains signs (US-grown minus
 imported). All 140 year-specific results, including zero variation, are in
 Fig3_blackberry_variation.csv. A dot requires both years to be clear, not
-that both years have the same direction.
+that both years have the same direction. Blackberries had the largest
+number of residues clear in both years across food/form combinations.
+The asterisk marks cypermethrin: in 2024 the lower bound for imports
+exceeded the US-grown upper bound despite incomplete records.
 
 Figure 3b-c and Table S2: matched_keys provides all 2,682 European pairs,
 EFSA_trace_dictionary the ranges, EFSA_labels the names. The direction in
