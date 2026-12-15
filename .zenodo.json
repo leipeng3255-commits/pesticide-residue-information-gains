@@ -1,8 +1,8 @@
 {
-  "title": "Reporting limits and sample origins govern directional certainty in pesticide residue comparisons — Reproducibility Code and Frozen Derived Tables",
+  "title": "US and European surveys rarely show whether domestic or imported produce has higher pesticide residues: data and code",
   "upload_type": "software",
-  "publication_date": "2026-12-14",
-  "description": "Reproducible figure-reconstruction scripts, SHA-256 verification manifests, frozen derived summary tables, and technical documentation accompanying the manuscript submitted to Environmental Science: Processes & Impacts.",
+  "version": "v1.1.0",
+  "description": "Derived data and code for the comparison of pesticide residues in domestic and imported produce. The release reconstructs Figures 1-4, Tables 1-3 and Supplementary Tables S1-S2 from USDA, EFSA and UK PRiF survey summaries. It adds the EFSA food and residue labels and retains all previously archived derived inputs. Raw monitoring records remain with the providers.",
   "creators": [
     {"name": "Peng, Lei", "affiliation": "China Agricultural University; Suzhou University"},
     {"name": "Liu, Xinxin", "affiliation": "Suzhou University"},
@@ -15,7 +15,7 @@
     {"name": "Li, Rong", "affiliation": "China Agricultural University"},
     {"name": "Xu, Jiuliang", "affiliation": "China Agricultural University"}
   ],
-  "keywords": ["pesticide residues", "left-censored data", "deterministic concentration intervals", "analytical metadata", "reproducibility"],
+  "keywords": ["pesticide residues", "food monitoring", "reporting limits", "sample origin", "domestic and imported produce"],
   "access_right": "open",
   "license": "MIT"
 }

@@ -1,0 +1,10 @@
+EFSA catalogue,Code,Name in Table S2,Catalogue definition
+MATRIX,P0232010A,Cucumbers,Cucumbers
+MATRIX,P0251020A,Lettuce,Lettuces
+MATRIX,P0231010A,Tomatoes,Tomatoes
+MATRIX,P0231020A,Sweet peppers,Sweet peppers/bell peppers
+PARAM,RF-00004683-PAR,Flonicamid,"Flonicamid (sum of flonicamid, TFNA and TFNG expressed as flonicamid)"
+PARAM,RF-1055-001-PPP,Ametoctradin,Ametoctradin
+PARAM,RF-0140-001-PPP,Dimethomorph,Dimethomorph (sum of isomers)
+PARAM,RF-0354-001-PPP,Propamocarb,"Propamocarb (Sum of propamocarb and its salts, expressed as propamocarb)"
+PARAM,RF-0049-001-PPP,Boscalid,Boscalid

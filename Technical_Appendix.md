@@ -1,6 +1,6 @@
 # Technical Appendix: Computational Pipeline, Solver Verification & Analysis Chronology
 
-This document records the complete engineering and computational verification details deliberately separated from the journal manuscript and Electronic Supplementary Information (ESI) of *"Reporting limits and sample origins govern directional certainty in pesticide residue comparisons"*.
+These notes cover the original analysis, including exploratory work not presented in the paper. For the current figure and table numbers, see `README.md`. The screening and recovery analyses below are historical, not additional ESI figures.
 
 ---
 
@@ -40,13 +40,13 @@ This document records the complete engineering and computational verification de
 ## 4. Analysis Chronology & Figure Rendering Pipeline
 
 * **Chronology:** The primary release audit preceded the feasibility-screening, fine-budget integer sweep, UK audited-summary comparator, and symmetric concentration-widening extensions; dated internal amendments record each extension and source check.
-* **Checksum Verification:** `verify_sha256.py` validates all 93 packaged frozen input files and scripts against `SHA256_MANIFEST.csv` prior to figure generation. All 80+ derived CSV/JSON data inputs remain 100% byte-for-byte identical to the frozen analysis outputs.
-* **Graphics Export:** Figures are generated in Python with Matplotlib using Arial (with Liberation Sans / DejaVu Sans fallback on Linux), saved as editable SVG (`svg.fonttype = 'none'`), EPS, PDF (`pdf.fonttype = 42`), and 600 dpi RGB LZW-compressed TIFF via Pillow (`PIL.Image`).
+* **Checksum verification:** The scripts use the original frozen derived data. The EFSA label dictionary is a separate addition. `verify_sha256.py` checks the files listed in `SHA256_MANIFEST.csv`.
+* **Graphics:** `redraw.py` writes the current four figures as SVG, PDF, PNG previews and 640 dpi RGB TIFFs. The earlier 11-figure layout is separate (`redraw_legacy.py`).
 
 ## 5. Exact Provider Codes & High-Precision Highlighted Endpoints
 
 * **PDP fresh blackberries deletion:** Provider commodity–form code `BK|FR` (removing `BK|FR` in PDP 2024 random-side masking shifts the prior-year-matched difference from `+7.34` to `+1.02` percentage points and the unrestricted difference from `−4.07` to `−19.32` percentage points).
 * **UK individual sample worksheets:** Provider-labelled `BNA` sheets in UK PRiF annual ODS files.
-* **Highlighted UK endpoints (6-decimal precision, rounded to 4 decimals in main text):**
+* **Highlighted UK endpoints (shown here in mg/kg; the manuscript reports differences in micrograms/kg):**
   * 2021 GB aubergine chlorate (ID 1): detailed summary `[−0.002651, 0.016019]` mg kg⁻¹; origin-linked `[0.000975, 0.016019]` mg kg⁻¹; exact zero-crossing widening $r = 121/10{,}933 \approx 1.11\%$.
   * 2024 GB broccoli spirotetramat (partial sum, ID 13): detailed summary `[0.001227, 0.018287]` mg kg⁻¹.

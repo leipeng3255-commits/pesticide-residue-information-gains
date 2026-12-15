@@ -17,13 +17,14 @@ Provider checksums (MD5/SHA-256) and archived raw-file hashes were verified befo
 ## Frozen Derived Artifacts (packaged here)
 
 * `data/` — frozen derived comparison-level tables produced by the analysis pipeline (denominators, interval endpoints, support/tie records, sensitivity and audit outputs). These are the only analysis inputs the figure-reconstruction scripts read.
-* `scripts/` — figure-reconstruction and audit scripts.
-* `SHA256_MANIFEST.csv` — SHA-256 checksums for every packaged input and script; validate with `python verify_sha256.py` (expected output: `SHA-256 PASS: 93 frozen inputs and source files`).
+* `data/dictionaries/EFSA_labels.csv` — names and definitions for the four food categories and five residues in Table S2, from the [EFSA catalogues](https://github.com/openefsa/efsa-catalogues) MATRIX 7.0 and PARAM 17.6. This dictionary adds labels, not new measurements.
+* `scripts/plot_main.py` and `scripts/paper_tables.py` — current figure and table reconstruction scripts. Other plotting scripts relate to earlier analyses.
+* `SHA256_MANIFEST.csv` — checksums of the release files, excluding the manifest itself. Run `python verify_sha256.py` to check them.
 * `Technical_Appendix.md` — computational pipeline, solver verification, and analysis chronology.
-* `redraw.py` — one-command regeneration of all 11 publication figures into `build/figures/` (requires `matplotlib`, `numpy`, `Pillow`, `PyYAML`; see `requirements.txt`).
+* `redraw.py` — regenerates Figures 1-4 and Tables 1-3, S1 and S2 under `build/paper/`.
 
 ## Regeneration Notes
 
 * All derived tables under `data/` are byte-for-byte identical to the frozen analysis outputs; they are inputs, not products, of the packaged scripts.
 * `build/` is generated output and is intentionally not packaged or checksummed.
-* Packaging of this repository (manifest regeneration after Zenodo DOI insertion) was completed on 14 December 2026; content of the frozen derived tables is unchanged from the analysis freeze.
+* All 73 files previously archived under `data/` are unchanged from v1.0.3. The current paper uses the 2023 and 2024 US surveys and 2024 European vegetable records; prior years in this repository include historical checks.
