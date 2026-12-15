@@ -1,0 +1,79 @@
+US and European surveys rarely show whether domestic or imported produce has higher pesticide residues
+
+Reproduce Figures 1-3 and S1 and Tables 1, 2, S1 and S2
+-------------------------------------------------------
+From the repository root, run:
+
+    Rscript --vanilla draw.R
+
+Tested with R 4.6.1, ggplot2 4.0.3, ragg, svglite and systemfonts. No network
+connection is needed when the libraries are installed. On macOS the PDF device
+is Quartz; elsewhere R needs Cairo PDF support. The print font is Helvetica
+Neue. Substituting Arial, Liberation Sans or DejaVu Sans may change spacing.
+Output: vector PDF and SVG, 300 dpi PNG, 640 dpi RGB LZW TIFF, source-value
+CSVs for figures and tables and sessionInfo.txt. The build/paper/ directory is
+regenerated when the script runs. Width in the manuscript: 157 mm.
+
+Provenance
+----------
+sources.csv maps all 14 unmodified input CSVs to their paths and SHA-256
+checksums in the derived data archive (v1.1.0, doi:10.5281/zenodo.25226237).
+The R code and current figure numbering belong to the accompanying paper,
+not to the earlier layout in that archive. File stems such as figure2H
+and tableS17b are historical data identifiers, not references in the paper.
+No previous artwork is an input. This code starts with derived results, not
+raw monitoring records. It does not repeat the UK optimisation or generate
+new random assignments. All plotting transformations are in draw.R.
+
+Interpretation and source map
+-----------------------------
+A comparison is for one food and residue within a survey and year. Counts
+refer to comparisons, not independent biological replicates. A higher group
+is identified only if its lowest possible mean exceeds the other group's
+highest possible mean. Direction 0 means unclear, not zero or equality.
+Ranges are compatible values, not confidence intervals. No significance
+tests or multiple-comparison adjustments are used in these figures.
+
+Figure 1 and Table 1: figure1E. Complete records have a value or upper
+limit for every result (finite). In panel b the denominator is other_finite,
+the subset with at least one detection. Table 1 also counts comparisons
+where limits were missing (open_reference); its last column adds clear
+results from both subsets.
+
+Figure 2a: figure1H and figure2H. For one fixed, reproducible random choice
+of origin group per comparison, remove the limits for non-detections in
+that group. The denominator is the initially clear, eligible subset
+(initial_determinate + recoverable), not all tested comparisons. Figure S1b
+gives two alternative priorities. Do not pool rows or infer actual rates
+of missing data. One European comparison had no non-detections.
+
+Figure 2b-d, Table 2 and Table S1: tableS17a_candidates and tableS17b_intervals.
+The 16 comparisons meeting the criteria are the same across the three levels
+of information. Fig2_UK_columns.csv maps each square column to its comparison.
+Detailed denotes the detailed summary; Origins denotes individual records.
+The R code converts exact fractions from mg/kg to micrograms/kg. In panel c
+and panel d the signed number at left is the lower bound, not the point
+estimate. Table 2 covers the four 2021 aubergine contrasts and Table S1
+the other 12. Imports are those classified as EC.
+
+Figure 3a: intersection of the two PDP baseline_signed_tipping files for
+fresh blackberries (BK, FR), an exploratory example. Bar lengths are the
+absolute minimum gaps. Fig3_blackberries.csv retains signs (US-grown minus
+imported). All 140 year-specific results, including zero variation, are in
+Fig3_blackberry_variation.csv. A dot requires both years to be clear, not
+that both years have the same direction.
+
+Figure 3b-c and Table S2: matched_keys provides all 2,682 European pairs,
+EFSA_trace_dictionary the ranges, EFSA_labels the names. The direction in
+each survey is matched to EFSA2024V2_baseline_signed_tipping and checked
+against tableS15a_efsa_common_support_stress at every tested level. Positive
+differences mean domestic produce had the higher average.
+
+Figure S1a: figure1G, requiring at least 5, 10 or 20 results per group.
+Figure S1b: figure2H, separate random, domestic-first and imports-first
+scenarios. Figure S1c: fixed_scenario_summary, checked against all three
+baseline_signed_tipping files. The denominator is the initially clear subset
+of complete comparisons in each survey. For all variation scenarios, each
+measured concentration may vary independently up or down within the given
+percentage. Reporting limits stay fixed. The percentages are hypothetical
+and are not measured laboratory errors.

@@ -41,7 +41,7 @@ These notes cover the original analysis, including exploratory work not presente
 
 * **Chronology:** The primary release audit preceded the feasibility-screening, fine-budget integer sweep, UK audited-summary comparator, and symmetric concentration-widening extensions; dated internal amendments record each extension and source check.
 * **Checksum verification:** The scripts use the original frozen derived data. The EFSA label dictionary is a separate addition. `verify_sha256.py` checks the files listed in `SHA256_MANIFEST.csv`.
-* **Graphics:** `redraw.py` writes the current four figures as SVG, PDF, PNG previews and 640 dpi RGB TIFFs. The earlier 11-figure layout is separate (`redraw_legacy.py`).
+* **Graphics:** `draw.R` writes Figures 1-3 and S1 as SVG, PDF, PNG previews and 640 dpi RGB TIFFs. The Python entry points `redraw_v110.py` and `redraw_legacy.py` preserve the earlier four- and eleven-figure layouts.
 
 ## 5. Exact Provider Codes & High-Precision Highlighted Endpoints
 

@@ -18,13 +18,13 @@ Provider checksums (MD5/SHA-256) and archived raw-file hashes were verified befo
 
 * `data/` — frozen derived comparison-level tables produced by the analysis pipeline (denominators, interval endpoints, support/tie records, sensitivity and audit outputs). These are the only analysis inputs the figure-reconstruction scripts read.
 * `data/dictionaries/EFSA_labels.csv` — names and definitions for the four food categories and five residues in Table S2, from the [EFSA catalogues](https://github.com/openefsa/efsa-catalogues) MATRIX 7.0 and PARAM 17.6. This dictionary adds labels, not new measurements.
-* `scripts/plot_main.py` and `scripts/paper_tables.py` — current figure and table reconstruction scripts. Other plotting scripts relate to earlier analyses.
+* `draw.R` and `R_figures.txt` — current R renderer and figure-specific data definitions. The historical Python scripts are retained for earlier layouts.
 * `SHA256_MANIFEST.csv` — checksums of the release files, excluding the manifest itself. Run `python verify_sha256.py` to check them.
 * `Technical_Appendix.md` — computational pipeline, solver verification, and analysis chronology.
-* `redraw.py` — regenerates Figures 1-4 and Tables 1-3, S1 and S2 under `build/paper/`.
+* `redraw.py` — verifies the archive and runs `draw.R` for Figures 1-3 and S1 and Tables 1, 2, S1 and S2 under `build/paper/`. `sources.csv` lists the 14 inputs.
 
 ## Regeneration Notes
 
 * All derived tables under `data/` are byte-for-byte identical to the frozen analysis outputs; they are inputs, not products, of the packaged scripts.
 * `build/` is generated output and is intentionally not packaged or checksummed.
-* All 73 files previously archived under `data/` are unchanged from v1.0.3. The current paper uses the 2023 and 2024 US surveys and 2024 European vegetable records; prior years in this repository include historical checks.
+* All 74 files under `data/` are unchanged from v1.1.0, including the EFSA label dictionary and 73 files from v1.0.3. The current paper uses the 2023 and 2024 US surveys and 2024 European vegetable records; prior years in this repository include historical checks.
